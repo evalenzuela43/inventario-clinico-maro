@@ -1,0 +1,27 @@
+# Dependencias
+node_modules/
+
+# Compilacion
+.next/
+out/
+build/
+dist/
+
+# Credenciales
+.env*
+!.env.example
+!.env.test.example
+
+# Supabase
+supabase/.temp/
+
+# Pruebas
+tests/resultados/
+coverage/
+
+# Respaldos y archivos temporales
+*.bak
+*.zip
+*.log
+.DS_Store
+Thumbs.db

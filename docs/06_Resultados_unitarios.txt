@@ -1,0 +1,50 @@
+
+> inventario-clinico@0.1.0 test
+> node --test tests/*.test.js
+
+TAP version 13
+# Subtest: FEFO consume primero el lote que vence antes
+ok 1 - FEFO consume primero el lote que vence antes
+  ---
+  duration_ms: 14.733112
+  type: 'test'
+  ...
+# Subtest: ignora lotes vencidos
+ok 2 - ignora lotes vencidos
+  ---
+  duration_ms: 0.559613
+  type: 'test'
+  ...
+# Subtest: rechaza cantidad no positiva
+ok 3 - rechaza cantidad no positiva
+  ---
+  duration_ms: 0.447223
+  type: 'test'
+  ...
+# Subtest: permisos por rol
+ok 4 - permisos por rol
+  ---
+  duration_ms: 0.222295
+  type: 'test'
+  ...
+# Subtest: rechaza fracciones, NaN e infinito
+ok 5 - rechaza fracciones, NaN e infinito
+  ---
+  duration_ms: 0.249076
+  type: 'test'
+  ...
+# Subtest: desempata por id y no muta lotes
+ok 6 - desempata por id y no muta lotes
+  ---
+  duration_ms: 0.23259
+  type: 'test'
+  ...
+1..6
+# tests 6
+# suites 0
+# pass 6
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 129.683201

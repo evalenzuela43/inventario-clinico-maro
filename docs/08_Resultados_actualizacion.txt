@@ -1,0 +1,88 @@
+TAP version 13
+# Subtest: FEFO consume primero el lote que vence antes
+ok 1 - FEFO consume primero el lote que vence antes
+  ---
+  duration_ms: 23.869694
+  type: 'test'
+  ...
+# Subtest: ignora lotes vencidos
+ok 2 - ignora lotes vencidos
+  ---
+  duration_ms: 4.387171
+  type: 'test'
+  ...
+# Subtest: rechaza cantidad no positiva
+ok 3 - rechaza cantidad no positiva
+  ---
+  duration_ms: 1.333472
+  type: 'test'
+  ...
+# Subtest: permisos por rol
+ok 4 - permisos por rol
+  ---
+  duration_ms: 0.49749
+  type: 'test'
+  ...
+# Subtest: rechaza fracciones, NaN e infinito
+ok 5 - rechaza fracciones, NaN e infinito
+  ---
+  duration_ms: 0.43492
+  type: 'test'
+  ...
+# Subtest: desempata por id y no muta lotes
+ok 6 - desempata por id y no muta lotes
+  ---
+  duration_ms: 0.315101
+  type: 'test'
+  ...
+# Subtest: busca sin acentos
+ok 7 - busca sin acentos
+  ---
+  duration_ms: 2.244669
+  type: 'test'
+  ...
+# Subtest: busca por SKU sin distinguir mayúsculas
+ok 8 - busca por SKU sin distinguir mayúsculas
+  ---
+  duration_ms: 4.320937
+  type: 'test'
+  ...
+# Subtest: búsqueda vacía mantiene registros
+ok 9 - búsqueda vacía mantiene registros
+  ---
+  duration_ms: 0.196249
+  type: 'test'
+  ...
+# Subtest: campo nulo no provoca excepción
+ok 10 - campo nulo no provoca excepción
+  ---
+  duration_ms: 0.286289
+  type: 'test'
+  ...
+# Subtest: paginación divide los registros
+ok 11 - paginación divide los registros
+  ---
+  duration_ms: 0.498369
+  type: 'test'
+  ...
+# Subtest: paginación ajusta página fuera de rango
+ok 12 - paginación ajusta página fuera de rango
+  ---
+  duration_ms: 0.319967
+  type: 'test'
+  ...
+# Subtest: paginación sin filas
+ok 13 - paginación sin filas
+  ---
+  duration_ms: 0.296179
+  type: 'test'
+  ...
+1..13
+# tests 13
+# suites 0
+# pass 13
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 149.645791
